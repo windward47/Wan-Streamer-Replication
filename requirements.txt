@@ -1,0 +1,37 @@
+# Core
+torch>=2.4.0
+transformers>=4.45.0
+accelerate>=0.30.0
+
+# Audio codec (Mimi — included in transformers >= 4.45)
+# No extra package needed: MimiModel is in transformers
+
+# Video VAE
+# Wan2.1 must be installed from source:
+# git clone https://github.com/Wan-Video/Wan2.1 && cd Wan2.1 && pip install -e .
+
+# Flow matching / diffusion
+diffusers>=0.28.0
+
+# Attention acceleration (optional but recommended)
+# flash-attn>=2.6.0  # Requires CUDA toolkit
+
+# Training utilities
+wandb>=0.16.0        # logging
+tensorboard>=2.14.0  # alternative logging
+
+# Data processing
+torchaudio>=2.4.0
+torchvision>=0.19.0
+pillow>=10.0.0
+soundfile>=0.12.0
+librosa>=0.10.0
+
+# Utilities
+tqdm>=4.66.0
+omegaconf>=2.3.0
+numpy>=1.24.0
+
+# Testing
+pytest>=8.0.0
+pytest-cov>=4.0.0
